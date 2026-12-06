@@ -25,13 +25,6 @@ Piyano is a piano bot that writes and plays its own music, right in your browser
 
 Piyano is a single file: `index.html`. Open it in a web browser and it works.
 
-### Put it online with GitHub Pages
-
-1. Upload `index.html` (and the `logos` folder for the README) to your GitHub repository.
-2. Go to **Settings → Pages**.
-3. Under **Branch**, pick `main` and the `/ (root)` folder, then press **Save**.
-4. After a minute your Piyano is live at `https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/`.
-
 ## Notes
 
 - The piano sound is made with code (Web Audio), not recordings.
