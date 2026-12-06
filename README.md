@@ -1,6 +1,6 @@
 # Piyano
 
-![Piyano logo](logos/piyano.png)
+![Piyano logo](piyano.png)
 
 **Good songs. Long songs. Cool effects. Imitate songs.**
 
